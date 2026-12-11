@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zanelerester.github.io/Ember-and-Spice/sitemap.xml

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; script-src 'self'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Page Not Found | Ember & Spice</title>
+    <meta name="description" content="This page could not be found. Head back to Ember & Spice for our menu and reservations.">
+    <meta name="keywords" content="Durban restaurant, bunny chow, curry restaurant Durban, Indian food Umhlanga, takeaway Durban, book a table">
+    <link rel="canonical" href="https://zanelerester.github.io/Ember-and-Spice/404.html">
+    <meta property="og:title" content="Page Not Found | Ember & Spice">
+    <meta property="og:description" content="This page could not be found. Head back to Ember & Spice for our menu and reservations.">
+    <meta property="og:type" content="restaurant">
+    <meta property="og:url" content="https://zanelerester.github.io/Ember-and-Spice/404.html">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <nav class="container nav-bar" aria-label="Main navigation">
+            <a href="index.html" class="logo">Ember <span>&amp;</span> Spice</a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="reservations.html">Reservations</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" type="button" aria-label="Open your order">🛍️ Order <span class="cart-count">0</span></button>
+                <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">☰</button>
+            </div>
+        </nav>
+    </header>
+    <main id="main">
+        <section class="page-hero" style="padding:130px 0">
+            <div class="container">
+                <h1>🍽️ This plate is empty</h1>
+                <p>The page you're looking for isn't on the menu.</p>
+                <p style="margin-top:24px"><a href="index.html" class="btn btn-primary">Back to home</a></p>
+            </div>
+        </section>
+    </main>
+
+    <div class="overlay" id="overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-hidden="true" aria-label="Your order">
+        <div class="cart-head">
+            <h2>Your order</h2>
+            <button class="icon-btn" type="button" aria-label="Close order">×</button>
+        </div>
+        <div class="cart-items" id="cart-items" aria-live="polite"></div>
+        <div class="cart-foot">
+            <div class="order-type" role="radiogroup" aria-label="Order type">
+                <label><input type="radio" name="order-type" value="collection" checked> Collection</label>
+                <label><input type="radio" name="order-type" value="delivery"> Delivery</label>
+            </div>
+            <div class="cart-line"><span>Subtotal</span><span id="cart-subtotal">R0.00</span></div>
+            <div class="cart-line"><span>Delivery</span><span id="cart-delivery">—</span></div>
+            <div class="cart-line cart-total"><span>Total</span><span id="cart-total">R0.00</span></div>
+            <small class="hint" id="cart-note"></small>
+            <button class="btn btn-primary" id="checkout-btn" type="button" disabled>Place order</button>
+        </div>
+    </aside>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h3>Ember &amp; Spice</h3>
+                <p>Durban curries, flame-grilled seafood and slow-cooked potjies, served with warm South African hospitality since 2014.</p>
+                <p><span class="status">Checking hours…</span></p>
+            </div>
+            <div>
+                <h3>Visit</h3>
+                <ul>
+                    <li>📍 45 Lighthouse Road, Umhlanga, Durban</li>
+                    <li>📞 <a href="tel:+27315550142">031 555 0142</a></li>
+                    <li>✉️ <a href="mailto:eat@emberandspice.co.za">eat@emberandspice.co.za</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="menu.html">Full menu</a></li>
+                    <li><a href="reservations.html">Book a table</a></li>
+                    <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                    <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">© <span class="year">2026</span> Ember &amp; Spice · Designed by Zanele Mbhele</div>
+    </footer>
+</body>
+</html>
